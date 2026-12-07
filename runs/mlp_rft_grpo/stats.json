@@ -1,0 +1,25 @@
+{
+  "mode": "grpo",
+  "init_adapter": "runs/mlp_rft_warmstart/adapter",
+  "trainable_parameters": 964608,
+  "rank": 2,
+  "targets": [
+    "q_proj",
+    "v_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "reward_mode": "shaped",
+  "curriculum": "hard_focus",
+  "group_size": 8,
+  "max_completion_length": 128,
+  "steps": 250,
+  "lr": 1.5e-05,
+  "beta": 0.01,
+  "temperature": 0.9,
+  "seconds": 985.44,
+  "peak_allocated_gib": 1.875,
+  "gpu": "Tesla T4",
+  "seed": 42
+}

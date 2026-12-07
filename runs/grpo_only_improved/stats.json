@@ -1,0 +1,24 @@
+{
+  "mode": "grpo",
+  "init_adapter": null,
+  "trainable_parameters": 995328,
+  "rank": 4,
+  "targets": [
+    "q_proj",
+    "v_proj",
+    "o_proj",
+    "down_proj"
+  ],
+  "reward_mode": "shaped",
+  "curriculum": "hard_focus",
+  "group_size": 8,
+  "max_completion_length": 128,
+  "steps": 250,
+  "lr": 2e-05,
+  "beta": 0.01,
+  "temperature": 0.9,
+  "seconds": 535.53,
+  "peak_allocated_gib": 1.787,
+  "gpu": "Tesla T4",
+  "seed": 42
+}

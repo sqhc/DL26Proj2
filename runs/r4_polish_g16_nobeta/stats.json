@@ -1,0 +1,24 @@
+{
+  "mode": "grpo",
+  "init_adapter": "runs/final_polish_grpo/adapter",
+  "trainable_parameters": 995328,
+  "rank": 4,
+  "targets": [
+    "q_proj",
+    "v_proj",
+    "o_proj",
+    "down_proj"
+  ],
+  "reward_mode": "starter",
+  "curriculum": "uniform",
+  "group_size": 16,
+  "max_completion_length": 128,
+  "steps": 250,
+  "lr": 5e-06,
+  "beta": 0.0,
+  "temperature": 1.05,
+  "seconds": 937.47,
+  "peak_allocated_gib": 1.873,
+  "gpu": "Tesla T4",
+  "seed": 42
+}

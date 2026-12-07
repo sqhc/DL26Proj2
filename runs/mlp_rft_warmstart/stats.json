@@ -1,0 +1,18 @@
+{
+  "mode": "rft",
+  "trainable_parameters": 964608,
+  "rank": 2,
+  "targets": [
+    "q_proj",
+    "v_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "accepted_traces": 1818,
+  "epochs": 2,
+  "seconds": 227.29,
+  "peak_allocated_gib": 4.042,
+  "gpu": "Tesla T4",
+  "seed": 42
+}
