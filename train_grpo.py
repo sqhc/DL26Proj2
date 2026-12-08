@@ -177,7 +177,7 @@ def run_rft(args):
     model, n_trainable = attach_or_load_lora(model, args.rank, targets, args.alpha_mult)
 
     class RFTDataset(Dataset):
-        def __init__(self, items, tokenizer, max_len=256):
+        def __init__(self, items, tokenizer, max_len=352):
             self.samples = []
             for ex in items:
                 p_ids = tokenizer(ex["prompt_str"], add_special_tokens=False)["input_ids"]
@@ -297,7 +297,7 @@ def run_grpo(args):
         per_device_train_batch_size=micro_bs,
         gradient_accumulation_steps=grad_accum,
         num_generations=args.group_size,
-        max_prompt_length=160,
+        max_prompt_length=224,
         max_completion_length=args.max_completion_length,
         learning_rate=args.lr,
         lr_scheduler_type="cosine",
@@ -306,7 +306,7 @@ def run_grpo(args):
         top_p=1.0,
         top_k=None,
         beta=args.beta,
-        loss_type="grpo",
+        loss_type="dr_grpo",
         num_iterations=1,
         fp16=not bf16,
         bf16=bf16,

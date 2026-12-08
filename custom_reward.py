@@ -45,8 +45,9 @@ def messages(expression: str, prompt_style: str = "structured"):
             "content": (
                 "You are a precise arithmetic solver. Follow standard order of operations "
                 "(parentheses, then multiplication, then addition/subtraction). "
-                "Show concise step-by-step working (for 2-digit multiplication, split into tens and ones). "
-                "Example: 23 * 14 - 5 -> 23*10=230, 23*4=92, 230+92=322, 322-5=317\nFINAL: 317\n"
+                "Show concise step-by-step working (for 2-digit multiplication, split into tens and ones).\n"
+                "Example 1: 23 * 14 - 5 -> 23*10=230, 23*4=92, 230+92=322, 322-5=317\nFINAL: 317\n"
+                "Example 2: (14 - 27) * 16 -> 14-27=-13, -13*10=-130, -13*6=-78, -130-78=-208\nFINAL: -208\n"
                 "End your response with a single final line: FINAL: <integer>"
             ),
         },
