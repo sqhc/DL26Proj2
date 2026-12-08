@@ -1,0 +1,4 @@
+Model,Overall,Easy,Medium,Hard,Fmt,Params,Time (s),Peak GiB
+1-Shot RFT Warm Start Only (r=4),91.67%,99.00%,95.00%,81.00%,99.67%,995328,728.11,6.956
+1-Shot Stage 1: RFT + Curriculum GRPO (r=4),91.33%,99.00%,92.00%,83.00%,100.00%,995328,1536.1,1.421
+1-Shot Stage 2: Hard-Error Polish GRPO (r=4),91.67%,99.00%,92.00%,84.00%,99.67%,995328,1529.49,1.883

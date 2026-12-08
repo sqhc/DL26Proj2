@@ -9,7 +9,8 @@ Reproducible codebase for the Fall 2026 Kaggle Arithmetic Reasoning competition 
 | **Stage 2: Hard-Error Polish GRPO** | `r=4`, `q/v/o/down` (`995,328`) | Error-filtered `train_focused.csv` (3x missed + hard + 200 replay) + strict exact-match reward (`lr=8e-6`, `beta=0.005`, `T=1.0`) | `0.90000` |
 | **Ablation: MLP-Heavy LoRA** | `r=2`, `q/v/gate/up/down` (`964,608`) | Full MLP projection adaptation (`gate/up/down`) at `r=2` through RFT + Stage 1 & 2 GRPO | `0.89444` |
 | **Stage 3: `G=16`, `beta=0.0` Polish** | `r=4`, `q/v/o/down` (`995,328`) | Doubled group size (`G=16`) and removed KL tether (`beta=0.0`, `lr=5e-6`, `T=1.05`) | `0.90000` |
-| **Final: Round-2 RFT + `G=16` GRPO** | `r=4`, `q/v/o/down` (`995,328`) | Off-policy `K=16` self-distillation from 0.90 policy on missed `train.csv` items + 1 ep SFT (`lr=2e-5`) + 100-step `G=16, beta=0.0` GRPO | **`0.90555`** |
+| **Stage 4: Round-2 RFT + `G=16` GRPO** | `r=4`, `q/v/o/down` (`995,328`) | Off-policy `K=16` self-distillation from 0.90 policy on missed `train.csv` items + 1 ep SFT (`lr=2e-5`) + 100-step `G=16, beta=0.0` GRPO | **`0.90555`** |
+| **Final (1-Shot): RFT + Curriculum + Polish GRPO** | `r=4`, `q/v/o/down` (`995,328`) | Added fixed 1-shot tens/ones worked example to `custom_reward.py` + RFT (2 ep) + Curriculum GRPO + Hard-Error Polish GRPO | **`0.915666`** |
 
 ## Repository Structure
 ```text
