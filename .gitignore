@@ -1,0 +1,18 @@
+# Python / caches
+__pycache__/
+*.pyc
+.cache/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Local archives and large intermediates
+*.zip
+*.7z
+*.tar.gz
+
+# Local experiment scaffolding (not part of the reproducible repo)
+report/
+local_mps/
