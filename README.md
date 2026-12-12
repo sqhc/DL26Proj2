@@ -58,3 +58,10 @@ Reproducible codebase for the Fall 2026 Kaggle Arithmetic Reasoning competition 
 - **Validation (300 rows):** overall **0.9500**, easy 1.00, medium 0.98, hard 0.87, 0 format failures.
 - **Frozen base reference:** overall **0.4733** (easy 0.96, medium 0.44, hard 0.02) from `outputs/base_val.metrics.json`.
 - **Hardware / time:** single Tesla T4; GRPO stage `final_rft_grpo` 250 steps in 1,090.67 s (`runs/final_rft_grpo/stats.json`).
+
+## Runtime Notes (reproduction)
+
+- `train_grpo.py` requires a single CUDA GPU (`CUDA_VISIBLE_DEVICES=0`); the inference path raises if CUDA is unavailable.
+- Tested environment: Python 3.11, `transformers==4.52.4`, `trl==0.18.1`, `peft==0.15.2`, `accelerate==1.7.0`, `datasets==3.6.0`, PyTorch with CUDA 12.x.
+- Frozen base reference (no adapter, starter prompt): validation 0.4667 (easy 0.95 / medium 0.42 / hard 0.03).
+- Shipped adapter: validation 0.9500 (easy 1.00 / medium 0.98 / hard 0.87), zero format failures.
