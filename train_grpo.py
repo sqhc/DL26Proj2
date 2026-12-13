@@ -306,7 +306,7 @@ def run_grpo(args):
         top_p=1.0,
         top_k=None,
         beta=args.beta,
-        loss_type="dr_grpo",
+        loss_type="grpo",
         num_iterations=1,
         fp16=not bf16,
         bf16=bf16,

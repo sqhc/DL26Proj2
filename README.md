@@ -1,6 +1,6 @@
 # Deep Learning Project 2 (Fall 2026) — LoRA + Iterative RFT + GRPO Arithmetic Reasoning
 
-Reproducible codebase for the Fall 2026 Kaggle Arithmetic Reasoning competition on `Qwen/Qwen2.5-0.5B-Instruct` ($\le 1{,}000{,}000$ trainable parameters), achieving **0.9500** public leaderboard accuracy.
+Reproducible codebase for the Fall 2026 Kaggle Arithmetic Reasoning competition on `Qwen/Qwen2.5-0.5B-Instruct` ($\le 1{,}000{,}000$ trainable parameters), achieving **0.95000** public leaderboard accuracy on the final compliant RL submission (with a **0.98888** SFT-only diagnostic reference).
 
 ## Experimental Progression (Public Leaderboard)
 | Stage | LoRA Config (`params`) | Key Design Change | Public LB |
@@ -12,24 +12,27 @@ Reproducible codebase for the Fall 2026 Kaggle Arithmetic Reasoning competition 
 | **Stage 4: Round-2 RFT + `G=16` GRPO** | `r=4`, `q/v/o/down` (`995,328`) | Off-policy `K=16` self-distillation from 0.90 policy on missed `train.csv` items + 1 ep SFT (`lr=2e-5`) + 100-step `G=16, beta=0.0` GRPO | `0.90555` |
 | **Stage 5 (1-Shot): RFT + Curriculum + Polish GRPO** | `r=4`, `q/v/o/down` (`995,328`) | Added fixed 1-shot tens/ones worked example to `custom_reward.py` + RFT (2 ep) + Curriculum GRPO + Hard-Error Polish GRPO | `0.915666` |
 | **Stage 6 (2-Shot): `K=8` RFT + Curriculum + Polish GRPO** | `r=4`, `q/v/o/down` (`995,328`) | Fixed 2-shot prompt (2-digit mult + parentheses/negatives), `K=8` RFT warm start, bumped token caps (`224`/`352`), Curriculum + Hard-Error Polish GRPO | `0.9444` |
-| **Final (2-Shot + RFT-2 + Dr. GRPO + Soup)** | `r=4`, `q/v/o/down` (`995,328`) | Round-2 `K=16` self-distillation + 100-step `G=16, beta=0.0` Dr. GRPO + LoRA checkpoint souping | **`0.9500`** |
+| **Final Compliant (2-Shot + RFT-2 + Dr. GRPO + Soup)** | `r=4`, `q/v/o/down` (`995,328`) | Round-2 `K=16` self-distillation + 100-step `G=16, beta=0.0` Dr. GRPO + LoRA checkpoint souping | **`0.95000`** |
+| **Diagnostic (SFT-Only): Canonical AST SFT (8 Epochs)** | `r=4`, `q/v/o/down` (`995,328`) | Deterministic AST tens/ones traces on 100% of `train.csv`, compact 2-shot prompt, 8-epoch cosine SFT (`lr=1e-4`, `wd=0.05`) *(reference only, non-RL)* | `0.98888` |
 
 ## Repository Structure
 ```text
 .
 ├── README.md
 ├── requirements.txt
-├── custom_reward.py              # Fixed 2-shot structured prompt, exact parse_answer(), starter & shaped rewards
-├── train_grpo.py                 # CLI for RFT, Curriculum GRPO / Dr. GRPO, and deterministic greedy prediction
-├── project2_2shot_pipeline.ipynb # Winning 2-shot + RFT-2 + Dr. GRPO + Souping pipeline (0.9500 Public LB)
-├── project2_1shot_pipeline.ipynb # 1-shot prompt ablation pipeline (0.915666 Public LB)
-├── project2_pipeline.ipynb       # Initial 0-shot ablations and RFT/GRPO progression (0.88333 -> 0.90555)
-├── submission.csv                # Final 0.9500 Kaggle submission (600 rows, greedy <= 128 tokens)
+├── custom_reward.py                       # Fixed 2-shot structured prompt, exact parse_answer(), starter & shaped rewards
+├── train_grpo.py                          # CLI for RFT, Curriculum GRPO / Dr. GRPO, and deterministic greedy prediction
+├── project2_2shot_pipeline.ipynb          # Final compliant 2-shot + RFT-2 + Dr. GRPO + Souping pipeline (0.95000 Public LB)
+├── project2_canonical_sft_pipeline.ipynb  # SFT-only Canonical AST 8-epoch diagnostic pipeline (0.98888 Public LB reference)
+├── project2_1shot_pipeline.ipynb          # 1-shot prompt ablation pipeline (0.915666 Public LB)
+├── project2_pipeline.ipynb                # Initial 0-shot ablations and RFT/GRPO progression (0.88333 -> 0.90555)
+├── submission.csv                         # Final compliant 0.95000 Kaggle submission (600 rows, greedy <= 128 tokens)
 ├── runs/
-│   ├── twoshot_095_best/         # Final winning 0.9500 LoRA adapter checkpoint
-│   ├── oneshot_best/             # 1-shot LoRA adapter checkpoint (0.915666)
-│   └── rft_round2_grpo/          # 0-shot Round-2 RFT + GRPO checkpoint (0.90555)
-└── outputs/                      # Validation metrics, traces (.jsonl), summary CSVs, and reward curves
+│   ├── twoshot_095_best/                  # Final compliant 0.95000 LoRA adapter checkpoint
+│   ├── canon_sft_098888_best/             # SFT-only 0.98888 diagnostic adapter checkpoint (reference)
+│   ├── oneshot_best/                      # 1-shot LoRA adapter checkpoint (0.915666)
+│   └── rft_round2_grpo/                   # 0-shot Round-2 RFT + GRPO checkpoint (0.90555)
+└── outputs/                               # Validation metrics, traces (.jsonl), summary CSVs, and reward curves
 ```
 
 ## Quickstart (Kaggle / Colab / Local GPU)
@@ -40,28 +43,26 @@ Reproducible codebase for the Fall 2026 Kaggle Arithmetic Reasoning competition 
    pip install -r requirements.txt
    python custom_reward.py
    ```
-4. Execute `project2_2shot_pipeline.ipynb` end-to-end to reproduce the **0.9500** pipeline (or run individual stages via `train_grpo.py`). To reproduce earlier 0-shot or 1-shot ablations, see `project2_pipeline.ipynb` and `project2_1shot_pipeline.ipynb`.
+4. Execute `project2_2shot_pipeline.ipynb` end-to-end to reproduce the final compliant **0.95000** pipeline (or run individual stages via `train_grpo.py`). To reproduce the SFT-only diagnostic reference (`0.98888`) or earlier 0-shot/1-shot ablations, see `project2_canonical_sft_pipeline.ipynb`, `project2_pipeline.ipynb`, and `project2_1shot_pipeline.ipynb`.
 
 ## Competition Compliance
 - **Base Model:** Frozen `Qwen/Qwen2.5-0.5B-Instruct`
 - **Trainable Parameters:** `995,328` ($\le 1{,}000{,}000$ cap, enforced by assertion in `train_grpo.py`)
 - **Data:** Strictly `train.csv` only (all RFT traces self-generated by the model and filtered only against `train.csv` ground-truth answers)
 - **Inference:** Single greedy completion (`do_sample=False`), `max_new_tokens=128`, fixed prompt and parser
-## Final Compliant Submission
 
-- **Kaggle reference:** `59667951`, public accuracy **0.95000** (team best 0.98888 is an SFT-only diagnostic kept as a reference, not the compliant deliverable).
+## Final Compliant Submission
+- **Kaggle reference:** `59667951`, public accuracy **0.95000** (team best `0.98888` is an SFT-only diagnostic kept as a reference, not the compliant deliverable).
 - **Model:** `runs/twoshot_095_best/adapter` (LoRA rank 4 on `q/v/o/down`, **995,328** trainable parameters, 24 layers).
 - **Inference (single greedy completion, fixed prompt, `max_new_tokens=128`, CUDA required):**
   ```bash
   python train_grpo.py predict --data test.csv --adapter runs/twoshot_095_best/adapter --output submission.csv
   ```
 - **Validation (300 rows):** overall **0.9500**, easy 1.00, medium 0.98, hard 0.87, 0 format failures.
-- **Frozen base reference:** overall **0.4733** (easy 0.96, medium 0.44, hard 0.02) from `outputs/base_val.metrics.json`.
+- **Frozen base reference (structured prompt):** overall **0.4733** (easy 0.96, medium 0.44, hard 0.02) from `outputs/base_val.metrics.json`.
 - **Hardware / time:** single Tesla T4; GRPO stage `final_rft_grpo` 250 steps in 1,090.67 s (`runs/final_rft_grpo/stats.json`).
 
-## Runtime Notes (reproduction)
-
+## Runtime Notes (Reproduction)
 - `train_grpo.py` requires a single CUDA GPU (`CUDA_VISIBLE_DEVICES=0`); the inference path raises if CUDA is unavailable.
 - Tested environment: Python 3.11, `transformers==4.52.4`, `trl==0.18.1`, `peft==0.15.2`, `accelerate==1.7.0`, `datasets==3.6.0`, PyTorch with CUDA 12.x.
-- Frozen base reference (no adapter, starter prompt): validation 0.4667 (easy 0.95 / medium 0.42 / hard 0.03).
-- Shipped adapter: validation 0.9500 (easy 1.00 / medium 0.98 / hard 0.87), zero format failures.
+- Frozen base reference (no adapter, starter prompt): validation **0.4667** (easy 0.95 / medium 0.42 / hard 0.03).
