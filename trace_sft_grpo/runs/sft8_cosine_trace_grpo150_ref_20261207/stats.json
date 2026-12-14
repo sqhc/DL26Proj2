@@ -1,0 +1,15 @@
+{
+  "trainable_parameters": 540672,
+  "rows": 1800,
+  "steps": 150,
+  "global_step": 150,
+  "seconds": 112.63972231373191,
+  "peak_allocated_gib": 2.0826611518859863,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "seed": 42,
+  "ref_model": "independent frozen SFT adapter",
+  "reference_hash_before": "3c2256ca320cb5540208fb7e22c6b2fec9cb1ee2a4457bfe2ad3c59df9aee8bd",
+  "reference_hash_after": "3c2256ca320cb5540208fb7e22c6b2fec9cb1ee2a4457bfe2ad3c59df9aee8bd",
+  "reference_unchanged": true,
+  "reference_initial_logit_max_abs_diff": 0.0
+}

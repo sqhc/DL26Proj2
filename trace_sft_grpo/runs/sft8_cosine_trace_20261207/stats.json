@@ -1,0 +1,20 @@
+{
+  "trainable_parameters": 540672,
+  "rows": 1800,
+  "epochs": 8,
+  "global_step": 1800,
+  "seconds": 145.03446766454726,
+  "peak_allocated_gib": 2.7768545150756836,
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "seed": 42,
+  "max_length": 160,
+  "learning_rate": 0.0002,
+  "save_steps": 450,
+  "trainer_args": {
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.05
+  },
+  "logged_learning_rate_first": 8.88888888888889e-06,
+  "logged_learning_rate_peak": 0.0001999972998023366,
+  "logged_learning_rate_last": 1.6876306598856417e-10
+}

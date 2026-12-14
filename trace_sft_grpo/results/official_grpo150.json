@@ -1,0 +1,74 @@
+{
+  "status": "official starter GRPO 150-step training and validation complete",
+  "model": {
+    "name": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775"
+  },
+  "training": {
+    "command": "CUDA_VISIBLE_DEVICES=1 proj2/.venv/bin/python proj2/starter/baseline.py train --data proj2/data/train.csv --steps 150 --output proj2/runs/official_grpo150",
+    "data": "proj2/data/train.csv",
+    "data_rows": 1800,
+    "steps": 150,
+    "prompts_per_step": 2,
+    "training_prompt_draws": 300,
+    "full_dataset_pass": false,
+    "rank": 8,
+    "lora_alpha": 16,
+    "target_modules": ["q_proj", "v_proj"],
+    "lora_dropout": 0.0,
+    "bias": "none",
+    "trainable_parameters": 540672,
+    "per_device_train_batch_size": 2,
+    "gradient_accumulation_steps": 4,
+    "num_generations": 4,
+    "max_prompt_length": 128,
+    "max_completion_length": 64,
+    "learning_rate": 2e-05,
+    "temperature": 0.9,
+    "top_p": 1.0,
+    "top_k": null,
+    "beta": 0.02,
+    "loss_type": "grpo",
+    "num_iterations": 1,
+    "seed": 42,
+    "output": "proj2/runs/official_grpo150",
+    "stats": "proj2/runs/official_grpo150/stats.json",
+    "history": "proj2/runs/official_grpo150/history.json",
+    "log": "proj2/runs/official_grpo150/train.log"
+  },
+  "evaluation": {
+    "command": "proj2/.venv/bin/python proj2/infer.py --split validation --adapter proj2/runs/official_grpo150/adapter --out proj2/runs/official_grpo150_validation --device cuda:0",
+    "output": "proj2/runs/official_grpo150_validation",
+    "config": "proj2/runs/official_grpo150_validation/config.json",
+    "metrics": "proj2/runs/official_grpo150_validation/metrics.json",
+    "responses": "proj2/runs/official_grpo150_validation/responses.jsonl",
+    "results": {
+      "rows": 300,
+      "valid": 300,
+      "all": {"correct": 144, "accuracy": 0.48},
+      "easy": {"correct": 97, "accuracy": 0.97},
+      "medium": {"correct": 44, "accuracy": 0.44},
+      "hard": {"correct": 3, "accuracy": 0.03}
+    }
+  },
+  "sources": {
+    "manifest": "proj2/sources/starter_manifest.json",
+    "train_sha256": "091ec0cc4610cdcc061d90d5e816e4de31111988b66d01bc0e3e21f4ba3a10c6",
+    "validation_sha256": "0c2139d34d23c79f4ba95cef71052e0a715ee4f5d57afa69df458c29d7916731",
+    "starter_baseline_sha256": "a2c29325d8790dc055e6b4c9f8eba487816b46cc3073794dec1ffdea1bcc1284",
+    "starter_reward_sha256": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db"
+  },
+  "code_sha256": {
+    "common.py": "68982d7e5c95eaf2b86bd33196fa1174a8341e00f155ee0a0be0ceb2322251f0",
+    "infer.py": "d52bf606abf43bb03418af2bcaee3867d64f068100e4566466ef8a8af3ef0c99"
+  },
+  "versions": {
+    "torch": "2.6.0+cu124",
+    "transformers": "4.52.4",
+    "trl": "0.18.1",
+    "peft": "0.15.2",
+    "accelerate": "1.7.0",
+    "datasets": "3.6.0"
+  },
+  "hardware": "NVIDIA GeForce RTX 4090"
+}

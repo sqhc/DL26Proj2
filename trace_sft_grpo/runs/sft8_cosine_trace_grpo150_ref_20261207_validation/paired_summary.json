@@ -1,0 +1,236 @@
+{
+  "sft_validation": "runs/sft8_cosine_trace_20261207_validation/responses.jsonl",
+  "grpo_validation": "runs/sft8_cosine_trace_grpo150_ref_20261207_validation/responses.jsonl",
+  "rows": 300,
+  "pair_ids_exact": true,
+  "pair_expressions_answers_exact": true,
+  "paired": {
+    "sft_to_grpo_newly_correct_count": 0,
+    "sft_to_grpo_newly_correct_ids": [],
+    "sft_to_grpo_newly_wrong_count": 0,
+    "sft_to_grpo_newly_wrong_ids": [],
+    "unchanged_correct_count": 298,
+    "unchanged_wrong_count": 2
+  },
+  "categories": {
+    "all": {
+      "sft": {
+        "rows": 300,
+        "valid": 300,
+        "correct": 298,
+        "accuracy": 0.9933333333333333,
+        "steps_before_final": {
+          "mean": 1.3333333333333333,
+          "min": 0,
+          "max": 4,
+          "counts": {
+            "0": 150,
+            "2": 100,
+            "4": 50
+          }
+        }
+      },
+      "grpo": {
+        "rows": 300,
+        "valid": 300,
+        "correct": 298,
+        "accuracy": 0.9933333333333333,
+        "steps_before_final": {
+          "mean": 1.3333333333333333,
+          "min": 0,
+          "max": 4,
+          "counts": {
+            "0": 150,
+            "2": 100,
+            "4": 50
+          }
+        }
+      }
+    },
+    "easy": {
+      "sft": {
+        "rows": 100,
+        "valid": 100,
+        "correct": 100,
+        "accuracy": 1.0,
+        "steps_before_final": {
+          "mean": 0,
+          "min": 0,
+          "max": 0,
+          "counts": {
+            "0": 100
+          }
+        }
+      },
+      "grpo": {
+        "rows": 100,
+        "valid": 100,
+        "correct": 100,
+        "accuracy": 1.0,
+        "steps_before_final": {
+          "mean": 0,
+          "min": 0,
+          "max": 0,
+          "counts": {
+            "0": 100
+          }
+        }
+      }
+    },
+    "medium": {
+      "sft": {
+        "rows": 100,
+        "valid": 100,
+        "correct": 98,
+        "accuracy": 0.98,
+        "steps_before_final": {
+          "mean": 1,
+          "min": 0,
+          "max": 2,
+          "counts": {
+            "0": 50,
+            "2": 50
+          }
+        }
+      },
+      "grpo": {
+        "rows": 100,
+        "valid": 100,
+        "correct": 98,
+        "accuracy": 0.98,
+        "steps_before_final": {
+          "mean": 1,
+          "min": 0,
+          "max": 2,
+          "counts": {
+            "0": 50,
+            "2": 50
+          }
+        }
+      }
+    },
+    "hard": {
+      "sft": {
+        "rows": 100,
+        "valid": 100,
+        "correct": 100,
+        "accuracy": 1.0,
+        "steps_before_final": {
+          "mean": 3,
+          "min": 2,
+          "max": 4,
+          "counts": {
+            "2": 50,
+            "4": 50
+          }
+        }
+      },
+      "grpo": {
+        "rows": 100,
+        "valid": 100,
+        "correct": 100,
+        "accuracy": 1.0,
+        "steps_before_final": {
+          "mean": 3,
+          "min": 2,
+          "max": 4,
+          "counts": {
+            "2": 50,
+            "4": 50
+          }
+        }
+      }
+    },
+    "add_multiply": {
+      "sft": {
+        "rows": 50,
+        "valid": 50,
+        "correct": 50,
+        "accuracy": 1.0,
+        "steps_before_final": {
+          "mean": 2,
+          "min": 2,
+          "max": 2,
+          "counts": {
+            "2": 50
+          }
+        }
+      },
+      "grpo": {
+        "rows": 50,
+        "valid": 50,
+        "correct": 50,
+        "accuracy": 1.0,
+        "steps_before_final": {
+          "mean": 2,
+          "min": 2,
+          "max": 2,
+          "counts": {
+            "2": 50
+          }
+        }
+      }
+    },
+    "parenthesized": {
+      "sft": {
+        "rows": 50,
+        "valid": 50,
+        "correct": 50,
+        "accuracy": 1.0,
+        "steps_before_final": {
+          "mean": 2,
+          "min": 2,
+          "max": 2,
+          "counts": {
+            "2": 50
+          }
+        }
+      },
+      "grpo": {
+        "rows": 50,
+        "valid": 50,
+        "correct": 50,
+        "accuracy": 1.0,
+        "steps_before_final": {
+          "mean": 2,
+          "min": 2,
+          "max": 2,
+          "counts": {
+            "2": 50
+          }
+        }
+      }
+    },
+    "multiply_subtract": {
+      "sft": {
+        "rows": 50,
+        "valid": 50,
+        "correct": 50,
+        "accuracy": 1.0,
+        "steps_before_final": {
+          "mean": 4,
+          "min": 4,
+          "max": 4,
+          "counts": {
+            "4": 50
+          }
+        }
+      },
+      "grpo": {
+        "rows": 50,
+        "valid": 50,
+        "correct": 50,
+        "accuracy": 1.0,
+        "steps_before_final": {
+          "mean": 4,
+          "min": 4,
+          "max": 4,
+          "counts": {
+            "4": 50
+          }
+        }
+      }
+    }
+  },
+  "steps_before_final_definition": "number of nonempty response lines before the first FINAL marker"
+}

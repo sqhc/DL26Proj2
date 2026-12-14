@@ -69,3 +69,5 @@ Reproducible codebase for the Fall 2026 Kaggle Arithmetic Reasoning competition 
 - Tested environment: Python 3.11, `transformers==4.52.4`, `trl==0.18.1`, `peft==0.15.2`, `accelerate==1.7.0`, `datasets==3.6.0`, PyTorch with CUDA 12.x.
 - End-to-end runtime on a single Tesla T4 GPU is ~25–30 minutes (~7 min for 8-epoch Canonical AST SFT warm-start + ~15–20 min for 60-step Dr. GRPO polish).
 - Frozen base reference (no adapter, starter prompt): validation **0.4667** (easy 0.95 / medium 0.42 / hard 0.03).
+## Trace SFT -> GRPO (report's main submission)
+`trace_sft_grpo/` holds the code, final LoRA adapter, and results for Kaggle submission `59817666` (public 0.98888): trace SFT on intermediate equations (q/v LoRA, rank 8, 540,672 parameters, official zero-shot starter prompt) followed by 150 GRPO steps with a frozen SFT reference. See `trace_sft_grpo/README.md`.

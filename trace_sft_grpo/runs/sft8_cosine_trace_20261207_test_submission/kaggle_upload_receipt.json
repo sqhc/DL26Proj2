@@ -1,0 +1,10 @@
+{
+  "command": "kaggle competitions submit -c nyu-dl-f26-project-2 -f proj2/runs/sft8_cosine_trace_20261207_test_submission/submission.csv -m 'SFT-only diagnostic: trace, cosine 8 epochs'",
+  "status": "rejected",
+  "exit_code": 1,
+  "response": "400 Client Error: Bad Request for url: https://api.kaggle.com/v1/competitions.CompetitionApiService/CreateSubmission",
+  "submissions_query": "kaggle competitions submissions -c nyu-dl-f26-project-2 -v",
+  "submissions_query_saved": "/tmp/kaggle_sft_only_submit_status_20261207.txt",
+  "duplicate_found": false,
+  "uploaded_once": true
+}

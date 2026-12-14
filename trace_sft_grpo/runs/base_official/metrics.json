@@ -1,0 +1,26 @@
+{
+  "rows": 300,
+  "valid": 289,
+  "inference_seconds": 8.285556377843022,
+  "peak_allocated_gib": 0.9642891883850098,
+  "all": {
+    "rows": 300,
+    "correct": 138,
+    "accuracy": 0.46
+  },
+  "easy": {
+    "rows": 100,
+    "correct": 96,
+    "accuracy": 0.96
+  },
+  "medium": {
+    "rows": 100,
+    "correct": 39,
+    "accuracy": 0.39
+  },
+  "hard": {
+    "rows": 100,
+    "correct": 3,
+    "accuracy": 0.03
+  }
+}

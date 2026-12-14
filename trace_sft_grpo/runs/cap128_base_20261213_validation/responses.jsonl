@@ -1,0 +1,300 @@
+{"id": "validation_0000", "expression": "69 - 41", "difficulty": "easy", "response": "FINAL: 28", "prediction": 28, "valid": true, "answer": 28, "correct": true}
+{"id": "validation_0001", "expression": "17 * 9", "difficulty": "medium", "response": "FINAL: 153", "prediction": 153, "valid": true, "answer": 153, "correct": true}
+{"id": "validation_0002", "expression": "79 - 78", "difficulty": "easy", "response": "FINAL: 1\n\nExplanation:\nTo calculate 79 - 78 using the standard order of operations (PEMDAS/BODMAS), we follow these steps:\n\n1. Subtract the numbers from left to right.\n   79 - 78 = 1\n\nFinal Answer: 1", "prediction": null, "valid": false, "answer": 1, "correct": false}
+{"id": "validation_0003", "expression": "66 * 78 - 26", "difficulty": "hard", "response": "FINAL: 502", "prediction": 502, "valid": true, "answer": 5122, "correct": false}
+{"id": "validation_0004", "expression": "50 + 8 * 9", "difficulty": "medium", "response": "FINAL: 63", "prediction": 63, "valid": true, "answer": 122, "correct": false}
+{"id": "validation_0005", "expression": "31 + 89", "difficulty": "easy", "response": "FINAL: 120", "prediction": 120, "valid": true, "answer": 120, "correct": true}
+{"id": "validation_0006", "expression": "(75 - 23) * 7", "difficulty": "hard", "response": "FINAL: 105", "prediction": 105, "valid": true, "answer": 364, "correct": false}
+{"id": "validation_0007", "expression": "25 + 47", "difficulty": "easy", "response": "FINAL: 72", "prediction": 72, "valid": true, "answer": 72, "correct": true}
+{"id": "validation_0008", "expression": "22 + 45", "difficulty": "easy", "response": "FINAL: 67", "prediction": 67, "valid": true, "answer": 67, "correct": true}
+{"id": "validation_0009", "expression": "39 * 64 - 29", "difficulty": "hard", "response": "FINAL: 250", "prediction": 250, "valid": true, "answer": 2467, "correct": false}
+{"id": "validation_0010", "expression": "42 * 7", "difficulty": "medium", "response": "FINAL: 304", "prediction": 304, "valid": true, "answer": 294, "correct": false}
+{"id": "validation_0011", "expression": "86 + 5 * 7", "difficulty": "medium", "response": "FINAL: 91", "prediction": 91, "valid": true, "answer": 121, "correct": false}
+{"id": "validation_0012", "expression": "24 * 3", "difficulty": "medium", "response": "FINAL: 72", "prediction": 72, "valid": true, "answer": 72, "correct": true}
+{"id": "validation_0013", "expression": "49 + 2 * 4", "difficulty": "medium", "response": "FINAL: 51", "prediction": 51, "valid": true, "answer": 57, "correct": false}
+{"id": "validation_0014", "expression": "(99 - 42) * 8", "difficulty": "hard", "response": "FINAL: 100", "prediction": 100, "valid": true, "answer": 456, "correct": false}
+{"id": "validation_0015", "expression": "45 * 2", "difficulty": "medium", "response": "FINAL: 90", "prediction": 90, "valid": true, "answer": 90, "correct": true}
+{"id": "validation_0016", "expression": "15 * 8", "difficulty": "medium", "response": "FINAL: 120", "prediction": 120, "valid": true, "answer": 120, "correct": true}
+{"id": "validation_0017", "expression": "46 + 83", "difficulty": "easy", "response": "FINAL: 129", "prediction": 129, "valid": true, "answer": 129, "correct": true}
+{"id": "validation_0018", "expression": "(75 - 57) * 5", "difficulty": "hard", "response": "FINAL: 100", "prediction": 100, "valid": true, "answer": 90, "correct": false}
+{"id": "validation_0019", "expression": "73 + 3 * 6", "difficulty": "medium", "response": "FINAL: 81", "prediction": 81, "valid": true, "answer": 91, "correct": false}
+{"id": "validation_0020", "expression": "72 * 85 - 44", "difficulty": "hard", "response": "FINAL: 6140", "prediction": 6140, "valid": true, "answer": 6076, "correct": false}
+{"id": "validation_0021", "expression": "(89 - 18) * 6", "difficulty": "hard", "response": "FINAL: 504", "prediction": 504, "valid": true, "answer": 426, "correct": false}
+{"id": "validation_0022", "expression": "85 + 94", "difficulty": "easy", "response": "FINAL: 179", "prediction": 179, "valid": true, "answer": 179, "correct": true}
+{"id": "validation_0023", "expression": "84 - 13", "difficulty": "easy", "response": "FINAL: 67", "prediction": 67, "valid": true, "answer": 71, "correct": false}
+{"id": "validation_0024", "expression": "(65 - 19) * 9", "difficulty": "hard", "response": "FINAL: 308", "prediction": 308, "valid": true, "answer": 414, "correct": false}
+{"id": "validation_0025", "expression": "22 + 5 * 6", "difficulty": "medium", "response": "FINAL: 30", "prediction": 30, "valid": true, "answer": 52, "correct": false}
+{"id": "validation_0026", "expression": "39 + 65", "difficulty": "easy", "response": "FINAL: 104", "prediction": 104, "valid": true, "answer": 104, "correct": true}
+{"id": "validation_0027", "expression": "(65 - 33) * 5", "difficulty": "hard", "response": "FINAL: 100", "prediction": 100, "valid": true, "answer": 160, "correct": false}
+{"id": "validation_0028", "expression": "92 * 3", "difficulty": "medium", "response": "FINAL: 276", "prediction": 276, "valid": true, "answer": 276, "correct": true}
+{"id": "validation_0029", "expression": "75 + 3 * 5", "difficulty": "medium", "response": "FINAL: 80", "prediction": 80, "valid": true, "answer": 90, "correct": false}
+{"id": "validation_0030", "expression": "44 + 76", "difficulty": "easy", "response": "FINAL: 120", "prediction": 120, "valid": true, "answer": 120, "correct": true}
+{"id": "validation_0031", "expression": "(36 - 15) * 8", "difficulty": "hard", "response": "FINAL: 72", "prediction": 72, "valid": true, "answer": 168, "correct": false}
+{"id": "validation_0032", "expression": "(99 - 52) * 7", "difficulty": "hard", "response": "FINAL: 130", "prediction": 130, "valid": true, "answer": 329, "correct": false}
+{"id": "validation_0033", "expression": "(93 - 93) * 9", "difficulty": "hard", "response": "FINAL: 0", "prediction": 0, "valid": true, "answer": 0, "correct": true}
+{"id": "validation_0034", "expression": "68 + 4 * 8", "difficulty": "medium", "response": "FINAL: 70", "prediction": 70, "valid": true, "answer": 100, "correct": false}
+{"id": "validation_0035", "expression": "32 * 2", "difficulty": "medium", "response": "FINAL: 64", "prediction": 64, "valid": true, "answer": 64, "correct": true}
+{"id": "validation_0036", "expression": "46 - 38", "difficulty": "easy", "response": "FINAL: 8", "prediction": 8, "valid": true, "answer": 8, "correct": true}
+{"id": "validation_0037", "expression": "33 * 9", "difficulty": "medium", "response": "FINAL: 287", "prediction": 287, "valid": true, "answer": 297, "correct": false}
+{"id": "validation_0038", "expression": "79 + 87", "difficulty": "easy", "response": "FINAL: 166", "prediction": 166, "valid": true, "answer": 166, "correct": true}
+{"id": "validation_0039", "expression": "18 * 75 - 86", "difficulty": "hard", "response": "FINAL: 130", "prediction": 130, "valid": true, "answer": 1264, "correct": false}
+{"id": "validation_0040", "expression": "13 * 67 - 84", "difficulty": "hard", "response": "FINAL: 905", "prediction": 905, "valid": true, "answer": 787, "correct": false}
+{"id": "validation_0041", "expression": "96 + 3 * 3", "difficulty": "medium", "response": "FINAL: 108", "prediction": 108, "valid": true, "answer": 105, "correct": false}
+{"id": "validation_0042", "expression": "16 * 61 - 38", "difficulty": "hard", "response": "FINAL: 970", "prediction": 970, "valid": true, "answer": 938, "correct": false}
+{"id": "validation_0043", "expression": "65 + 97", "difficulty": "easy", "response": "FINAL: 162", "prediction": 162, "valid": true, "answer": 162, "correct": true}
+{"id": "validation_0044", "expression": "88 * 2", "difficulty": "medium", "response": "FINAL: 176", "prediction": 176, "valid": true, "answer": 176, "correct": true}
+{"id": "validation_0045", "expression": "11 * 49 - 65", "difficulty": "hard", "response": "FINAL: 307", "prediction": 307, "valid": true, "answer": 474, "correct": false}
+{"id": "validation_0046", "expression": "40 * 95 - 50", "difficulty": "hard", "response": "FINAL: 3650", "prediction": 3650, "valid": true, "answer": 3750, "correct": false}
+{"id": "validation_0047", "expression": "43 * 8", "difficulty": "medium", "response": "FINAL: 344", "prediction": 344, "valid": true, "answer": 344, "correct": true}
+{"id": "validation_0048", "expression": "13 * 8", "difficulty": "medium", "response": "FINAL: 104", "prediction": 104, "valid": true, "answer": 104, "correct": true}
+{"id": "validation_0049", "expression": "98 + 5 * 9", "difficulty": "medium", "response": "FINAL: 103", "prediction": 103, "valid": true, "answer": 143, "correct": false}
+{"id": "validation_0050", "expression": "70 + 5 * 8", "difficulty": "medium", "response": "FINAL: 63", "prediction": 63, "valid": true, "answer": 110, "correct": false}
+{"id": "validation_0051", "expression": "47 + 77", "difficulty": "easy", "response": "FINAL: 124", "prediction": 124, "valid": true, "answer": 124, "correct": true}
+{"id": "validation_0052", "expression": "57 + 69", "difficulty": "easy", "response": "FINAL: 126", "prediction": 126, "valid": true, "answer": 126, "correct": true}
+{"id": "validation_0053", "expression": "40 * 5", "difficulty": "medium", "response": "FINAL: 200", "prediction": 200, "valid": true, "answer": 200, "correct": true}
+{"id": "validation_0054", "expression": "26 * 2", "difficulty": "medium", "response": "FINAL: 53", "prediction": 53, "valid": true, "answer": 52, "correct": false}
+{"id": "validation_0055", "expression": "(82 - 62) * 8", "difficulty": "hard", "response": "FINAL: 190", "prediction": 190, "valid": true, "answer": 160, "correct": false}
+{"id": "validation_0056", "expression": "59 - 15", "difficulty": "easy", "response": "FINAL: 44", "prediction": 44, "valid": true, "answer": 44, "correct": true}
+{"id": "validation_0057", "expression": "28 * 7", "difficulty": "medium", "response": "FINAL: 196", "prediction": 196, "valid": true, "answer": 196, "correct": true}
+{"id": "validation_0058", "expression": "39 * 6", "difficulty": "medium", "response": "FINAL: 234", "prediction": 234, "valid": true, "answer": 234, "correct": true}
+{"id": "validation_0059", "expression": "40 + 3 * 6", "difficulty": "medium", "response": "FINAL: 58", "prediction": 58, "valid": true, "answer": 58, "correct": true}
+{"id": "validation_0060", "expression": "44 * 8", "difficulty": "medium", "response": "FINAL: 352", "prediction": 352, "valid": true, "answer": 352, "correct": true}
+{"id": "validation_0061", "expression": "(72 - 58) * 5", "difficulty": "hard", "response": "FINAL: 100", "prediction": 100, "valid": true, "answer": 70, "correct": false}
+{"id": "validation_0062", "expression": "37 + 99", "difficulty": "easy", "response": "FINAL: 136", "prediction": 136, "valid": true, "answer": 136, "correct": true}
+{"id": "validation_0063", "expression": "28 - 18", "difficulty": "easy", "response": "FINAL: 10", "prediction": 10, "valid": true, "answer": 10, "correct": true}
+{"id": "validation_0064", "expression": "58 + 2 * 5", "difficulty": "medium", "response": "FINAL: 60", "prediction": 60, "valid": true, "answer": 68, "correct": false}
+{"id": "validation_0065", "expression": "63 * 73 - 16", "difficulty": "hard", "response": "FINAL: 459", "prediction": 459, "valid": true, "answer": 4583, "correct": false}
+{"id": "validation_0066", "expression": "56 * 78 - 25", "difficulty": "hard", "response": "FINAL: 4130", "prediction": 4130, "valid": true, "answer": 4343, "correct": false}
+{"id": "validation_0067", "expression": "(84 - 11) * 4", "difficulty": "hard", "response": "FINAL: 308", "prediction": 308, "valid": true, "answer": 292, "correct": false}
+{"id": "validation_0068", "expression": "27 * 56 - 19", "difficulty": "hard", "response": "FINAL: 138", "prediction": 138, "valid": true, "answer": 1493, "correct": false}
+{"id": "validation_0069", "expression": "(66 - 41) * 5", "difficulty": "hard", "response": "FINAL: 90", "prediction": 90, "valid": true, "answer": 125, "correct": false}
+{"id": "validation_0070", "expression": "84 - 57", "difficulty": "easy", "response": "FINAL: 27", "prediction": 27, "valid": true, "answer": 27, "correct": true}
+{"id": "validation_0071", "expression": "11 * 46 - 93", "difficulty": "hard", "response": "FINAL: 507", "prediction": 507, "valid": true, "answer": 413, "correct": false}
+{"id": "validation_0072", "expression": "31 * 9", "difficulty": "medium", "response": "FINAL: 281", "prediction": 281, "valid": true, "answer": 279, "correct": false}
+{"id": "validation_0073", "expression": "(77 - 60) * 9", "difficulty": "hard", "response": "FINAL: 138", "prediction": 138, "valid": true, "answer": 153, "correct": false}
+{"id": "validation_0074", "expression": "60 - 38", "difficulty": "easy", "response": "FINAL: 22", "prediction": 22, "valid": true, "answer": 22, "correct": true}
+{"id": "validation_0075", "expression": "21 * 7", "difficulty": "medium", "response": "FINAL: 147", "prediction": 147, "valid": true, "answer": 147, "correct": true}
+{"id": "validation_0076", "expression": "46 - 31", "difficulty": "easy", "response": "FINAL: 15", "prediction": 15, "valid": true, "answer": 15, "correct": true}
+{"id": "validation_0077", "expression": "62 - 50", "difficulty": "easy", "response": "FINAL: 12", "prediction": 12, "valid": true, "answer": 12, "correct": true}
+{"id": "validation_0078", "expression": "(75 - 54) * 2", "difficulty": "hard", "response": "FINAL: 108", "prediction": 108, "valid": true, "answer": 42, "correct": false}
+{"id": "validation_0079", "expression": "12 + 74", "difficulty": "easy", "response": "FINAL: 86", "prediction": 86, "valid": true, "answer": 86, "correct": true}
+{"id": "validation_0080", "expression": "16 + 4 * 5", "difficulty": "medium", "response": "FINAL: 30", "prediction": 30, "valid": true, "answer": 36, "correct": false}
+{"id": "validation_0081", "expression": "70 - 68", "difficulty": "easy", "response": "FINAL: 2", "prediction": 2, "valid": true, "answer": 2, "correct": true}
+{"id": "validation_0082", "expression": "45 - 30", "difficulty": "easy", "response": "FINAL: 15", "prediction": 15, "valid": true, "answer": 15, "correct": true}
+{"id": "validation_0083", "expression": "36 * 81 - 62", "difficulty": "hard", "response": "FINAL: 257", "prediction": 257, "valid": true, "answer": 2854, "correct": false}
+{"id": "validation_0084", "expression": "45 + 88", "difficulty": "easy", "response": "FINAL: 133", "prediction": 133, "valid": true, "answer": 133, "correct": true}
+{"id": "validation_0085", "expression": "17 + 67", "difficulty": "easy", "response": "FINAL: 84", "prediction": 84, "valid": true, "answer": 84, "correct": true}
+{"id": "validation_0086", "expression": "40 + 92", "difficulty": "easy", "response": "FINAL: 132", "prediction": 132, "valid": true, "answer": 132, "correct": true}
+{"id": "validation_0087", "expression": "28 + 59", "difficulty": "easy", "response": "FINAL: 87", "prediction": 87, "valid": true, "answer": 87, "correct": true}
+{"id": "validation_0088", "expression": "65 + 2 * 9", "difficulty": "medium", "response": "FINAL: 71", "prediction": 71, "valid": true, "answer": 83, "correct": false}
+{"id": "validation_0089", "expression": "97 - 40", "difficulty": "easy", "response": "FINAL: 57", "prediction": 57, "valid": true, "answer": 57, "correct": true}
+{"id": "validation_0090", "expression": "(90 - 36) * 8", "difficulty": "hard", "response": "FINAL: 150", "prediction": 150, "valid": true, "answer": 432, "correct": false}
+{"id": "validation_0091", "expression": "43 - 39", "difficulty": "easy", "response": "FINAL: 4", "prediction": 4, "valid": true, "answer": 4, "correct": true}
+{"id": "validation_0092", "expression": "90 + 3 * 9", "difficulty": "medium", "response": "FINAL: 108", "prediction": 108, "valid": true, "answer": 117, "correct": false}
+{"id": "validation_0093", "expression": "15 + 37", "difficulty": "easy", "response": "FINAL: 52", "prediction": 52, "valid": true, "answer": 52, "correct": true}
+{"id": "validation_0094", "expression": "31 + 54", "difficulty": "easy", "response": "FINAL: 85", "prediction": 85, "valid": true, "answer": 85, "correct": true}
+{"id": "validation_0095", "expression": "57 * 79 - 22", "difficulty": "hard", "response": "FINAL: 380", "prediction": 380, "valid": true, "answer": 4481, "correct": false}
+{"id": "validation_0096", "expression": "57 + 95", "difficulty": "easy", "response": "FINAL: 152", "prediction": 152, "valid": true, "answer": 152, "correct": true}
+{"id": "validation_0097", "expression": "30 * 37 - 71", "difficulty": "hard", "response": "FINAL: 125", "prediction": 125, "valid": true, "answer": 1039, "correct": false}
+{"id": "validation_0098", "expression": "31 + 48", "difficulty": "easy", "response": "FINAL: 79", "prediction": 79, "valid": true, "answer": 79, "correct": true}
+{"id": "validation_0099", "expression": "87 + 94", "difficulty": "easy", "response": "FINAL: 181", "prediction": 181, "valid": true, "answer": 181, "correct": true}
+{"id": "validation_0100", "expression": "45 * 4", "difficulty": "medium", "response": "FINAL: 180", "prediction": 180, "valid": true, "answer": 180, "correct": true}
+{"id": "validation_0101", "expression": "39 + 80", "difficulty": "easy", "response": "FINAL: 119", "prediction": 119, "valid": true, "answer": 119, "correct": true}
+{"id": "validation_0102", "expression": "52 + 6 * 8", "difficulty": "medium", "response": "FINAL: 50", "prediction": 50, "valid": true, "answer": 100, "correct": false}
+{"id": "validation_0103", "expression": "72 + 3 * 7", "difficulty": "medium", "response": "FINAL: 80", "prediction": 80, "valid": true, "answer": 93, "correct": false}
+{"id": "validation_0104", "expression": "(86 - 29) * 8", "difficulty": "hard", "response": "FINAL: 100", "prediction": 100, "valid": true, "answer": 456, "correct": false}
+{"id": "validation_0105", "expression": "79 * 9", "difficulty": "medium", "response": "FINAL: 751", "prediction": 751, "valid": true, "answer": 711, "correct": false}
+{"id": "validation_0106", "expression": "21 * 62 - 88", "difficulty": "hard", "response": "FINAL: 130", "prediction": 130, "valid": true, "answer": 1214, "correct": false}
+{"id": "validation_0107", "expression": "(53 - 34) * 8", "difficulty": "hard", "response": "FINAL: 10", "prediction": 10, "valid": true, "answer": 152, "correct": false}
+{"id": "validation_0108", "expression": "78 * 97 - 68", "difficulty": "hard", "response": "FINAL: 705", "prediction": 705, "valid": true, "answer": 7498, "correct": false}
+{"id": "validation_0109", "expression": "(65 - 38) * 5", "difficulty": "hard", "response": "FINAL: 107", "prediction": 107, "valid": true, "answer": 135, "correct": false}
+{"id": "validation_0110", "expression": "83 - 81", "difficulty": "easy", "response": "FINAL: 2", "prediction": 2, "valid": true, "answer": 2, "correct": true}
+{"id": "validation_0111", "expression": "11 * 34 - 27", "difficulty": "hard", "response": "FINAL: 45", "prediction": 45, "valid": true, "answer": 347, "correct": false}
+{"id": "validation_0112", "expression": "(65 - 20) * 2", "difficulty": "hard", "response": "FINAL: 70", "prediction": 70, "valid": true, "answer": 90, "correct": false}
+{"id": "validation_0113", "expression": "(44 - 10) * 6", "difficulty": "hard", "response": "FINAL: 240", "prediction": 240, "valid": true, "answer": 204, "correct": false}
+{"id": "validation_0114", "expression": "(65 - 45) * 8", "difficulty": "hard", "response": "FINAL: 130", "prediction": 130, "valid": true, "answer": 160, "correct": false}
+{"id": "validation_0115", "expression": "49 + 75", "difficulty": "easy", "response": "FINAL: 124", "prediction": 124, "valid": true, "answer": 124, "correct": true}
+{"id": "validation_0116", "expression": "68 + 2 * 5", "difficulty": "medium", "response": "FINAL: 70", "prediction": 70, "valid": true, "answer": 78, "correct": false}
+{"id": "validation_0117", "expression": "94 + 3 * 7", "difficulty": "medium", "response": "FINAL: 105", "prediction": 105, "valid": true, "answer": 115, "correct": false}
+{"id": "validation_0118", "expression": "51 + 5 * 8", "difficulty": "medium", "response": "FINAL: 63", "prediction": 63, "valid": true, "answer": 91, "correct": false}
+{"id": "validation_0119", "expression": "(67 - 45) * 8", "difficulty": "hard", "response": "FINAL: 103", "prediction": 103, "valid": true, "answer": 176, "correct": false}
+{"id": "validation_0120", "expression": "13 * 35 - 31", "difficulty": "hard", "response": "FINAL: 460", "prediction": 460, "valid": true, "answer": 424, "correct": false}
+{"id": "validation_0121", "expression": "33 + 42", "difficulty": "easy", "response": "FINAL: 75", "prediction": 75, "valid": true, "answer": 75, "correct": true}
+{"id": "validation_0122", "expression": "38 * 8", "difficulty": "medium", "response": "FINAL: 304", "prediction": 304, "valid": true, "answer": 304, "correct": true}
+{"id": "validation_0123", "expression": "35 * 9", "difficulty": "medium", "response": "FINAL: 315", "prediction": 315, "valid": true, "answer": 315, "correct": true}
+{"id": "validation_0124", "expression": "(48 - 14) * 7", "difficulty": "hard", "response": "FINAL: 304", "prediction": 304, "valid": true, "answer": 238, "correct": false}
+{"id": "validation_0125", "expression": "71 - 47", "difficulty": "easy", "response": "FINAL: 24", "prediction": 24, "valid": true, "answer": 24, "correct": true}
+{"id": "validation_0126", "expression": "35 * 92 - 56", "difficulty": "hard", "response": "FINAL: 3108", "prediction": 3108, "valid": true, "answer": 3164, "correct": false}
+{"id": "validation_0127", "expression": "61 * 68 - 36", "difficulty": "hard", "response": "FINAL: 405", "prediction": 405, "valid": true, "answer": 4112, "correct": false}
+{"id": "validation_0128", "expression": "11 - 11", "difficulty": "easy", "response": "FINAL: 0", "prediction": 0, "valid": true, "answer": 0, "correct": true}
+{"id": "validation_0129", "expression": "34 + 86", "difficulty": "easy", "response": "FINAL: 110", "prediction": 110, "valid": true, "answer": 120, "correct": false}
+{"id": "validation_0130", "expression": "83 * 98 - 18", "difficulty": "hard", "response": "FINAL: 750", "prediction": 750, "valid": true, "answer": 8116, "correct": false}
+{"id": "validation_0131", "expression": "35 * 44 - 34", "difficulty": "hard", "response": "FINAL: 148", "prediction": 148, "valid": true, "answer": 1506, "correct": false}
+{"id": "validation_0132", "expression": "85 + 86", "difficulty": "easy", "response": "FINAL: 171", "prediction": 171, "valid": true, "answer": 171, "correct": true}
+{"id": "validation_0133", "expression": "66 * 3", "difficulty": "medium", "response": "FINAL: 198", "prediction": 198, "valid": true, "answer": 198, "correct": true}
+{"id": "validation_0134", "expression": "69 + 74", "difficulty": "easy", "response": "FINAL: 143", "prediction": 143, "valid": true, "answer": 143, "correct": true}
+{"id": "validation_0135", "expression": "73 * 9", "difficulty": "medium", "response": "FINAL: 687", "prediction": 687, "valid": true, "answer": 657, "correct": false}
+{"id": "validation_0136", "expression": "38 * 7", "difficulty": "medium", "response": "FINAL: 266", "prediction": 266, "valid": true, "answer": 266, "correct": true}
+{"id": "validation_0137", "expression": "36 * 82 - 50", "difficulty": "hard", "response": "FINAL: 2918", "prediction": 2918, "valid": true, "answer": 2902, "correct": false}
+{"id": "validation_0138", "expression": "81 * 5", "difficulty": "medium", "response": "FINAL: 405", "prediction": 405, "valid": true, "answer": 405, "correct": true}
+{"id": "validation_0139", "expression": "40 + 4 * 9", "difficulty": "medium", "response": "FINAL: 54", "prediction": 54, "valid": true, "answer": 76, "correct": false}
+{"id": "validation_0140", "expression": "76 - 37", "difficulty": "easy", "response": "FINAL: 39", "prediction": 39, "valid": true, "answer": 39, "correct": true}
+{"id": "validation_0141", "expression": "67 * 78 - 39", "difficulty": "hard", "response": "FINAL: 501", "prediction": 501, "valid": true, "answer": 5187, "correct": false}
+{"id": "validation_0142", "expression": "59 * 6", "difficulty": "medium", "response": "FINAL: 354", "prediction": 354, "valid": true, "answer": 354, "correct": true}
+{"id": "validation_0143", "expression": "33 * 75 - 88", "difficulty": "hard", "response": "FINAL: 240", "prediction": 240, "valid": true, "answer": 2387, "correct": false}
+{"id": "validation_0144", "expression": "(99 - 62) * 3", "difficulty": "hard", "response": "FINAL: 105", "prediction": 105, "valid": true, "answer": 111, "correct": false}
+{"id": "validation_0145", "expression": "50 + 2 * 2", "difficulty": "medium", "response": "FINAL: 54", "prediction": 54, "valid": true, "answer": 54, "correct": true}
+{"id": "validation_0146", "expression": "90 * 8", "difficulty": "medium", "response": "FINAL: 720", "prediction": 720, "valid": true, "answer": 720, "correct": true}
+{"id": "validation_0147", "expression": "77 + 5 * 6", "difficulty": "medium", "response": "FINAL: 83", "prediction": 83, "valid": true, "answer": 107, "correct": false}
+{"id": "validation_0148", "expression": "31 + 91", "difficulty": "easy", "response": "FINAL: 122", "prediction": 122, "valid": true, "answer": 122, "correct": true}
+{"id": "validation_0149", "expression": "80 + 6 * 9", "difficulty": "medium", "response": "FINAL: 74", "prediction": 74, "valid": true, "answer": 134, "correct": false}
+{"id": "validation_0150", "expression": "(88 - 42) * 8", "difficulty": "hard", "response": "FINAL: 160", "prediction": 160, "valid": true, "answer": 368, "correct": false}
+{"id": "validation_0151", "expression": "71 + 9 * 9", "difficulty": "medium", "response": "FINAL: 80", "prediction": 80, "valid": true, "answer": 152, "correct": false}
+{"id": "validation_0152", "expression": "49 + 95", "difficulty": "easy", "response": "FINAL: 144", "prediction": 144, "valid": true, "answer": 144, "correct": true}
+{"id": "validation_0153", "expression": "27 + 5 * 6", "difficulty": "medium", "response": "FINAL: 39", "prediction": 39, "valid": true, "answer": 57, "correct": false}
+{"id": "validation_0154", "expression": "49 * 50 - 73", "difficulty": "hard", "response": "FINAL: 241", "prediction": 241, "valid": true, "answer": 2377, "correct": false}
+{"id": "validation_0155", "expression": "35 * 66 - 69", "difficulty": "hard", "response": "FINAL: 2370", "prediction": 2370, "valid": true, "answer": 2241, "correct": false}
+{"id": "validation_0156", "expression": "31 * 67 - 32", "difficulty": "hard", "response": "FINAL: 205", "prediction": 205, "valid": true, "answer": 2045, "correct": false}
+{"id": "validation_0157", "expression": "47 * 76 - 57", "difficulty": "hard", "response": "FINAL: 3419", "prediction": 3419, "valid": true, "answer": 3515, "correct": false}
+{"id": "validation_0158", "expression": "81 + 9 * 9", "difficulty": "medium", "response": "FINAL: 90", "prediction": 90, "valid": true, "answer": 162, "correct": false}
+{"id": "validation_0159", "expression": "81 + 6 * 8", "difficulty": "medium", "response": "FINAL: 93", "prediction": 93, "valid": true, "answer": 129, "correct": false}
+{"id": "validation_0160", "expression": "19 * 31 - 69", "difficulty": "hard", "response": "FINAL: 570", "prediction": 570, "valid": true, "answer": 520, "correct": false}
+{"id": "validation_0161", "expression": "59 * 80 - 82", "difficulty": "hard", "response": "FINAL: 436", "prediction": 436, "valid": true, "answer": 4638, "correct": false}
+{"id": "validation_0162", "expression": "(88 - 58) * 8", "difficulty": "hard", "response": "FINAL: 160", "prediction": 160, "valid": true, "answer": 240, "correct": false}
+{"id": "validation_0163", "expression": "25 * 6", "difficulty": "medium", "response": "FINAL: 150", "prediction": 150, "valid": true, "answer": 150, "correct": true}
+{"id": "validation_0164", "expression": "54 - 10", "difficulty": "easy", "response": "FINAL: 44", "prediction": 44, "valid": true, "answer": 44, "correct": true}
+{"id": "validation_0165", "expression": "61 + 2 * 4", "difficulty": "medium", "response": "FINAL: 63", "prediction": 63, "valid": true, "answer": 69, "correct": false}
+{"id": "validation_0166", "expression": "30 + 98", "difficulty": "easy", "response": "FINAL: 128", "prediction": 128, "valid": true, "answer": 128, "correct": true}
+{"id": "validation_0167", "expression": "45 * 3", "difficulty": "medium", "response": "FINAL: 135", "prediction": 135, "valid": true, "answer": 135, "correct": true}
+{"id": "validation_0168", "expression": "87 - 32", "difficulty": "easy", "response": "FINAL: 55", "prediction": 55, "valid": true, "answer": 55, "correct": true}
+{"id": "validation_0169", "expression": "81 - 34", "difficulty": "easy", "response": "FINAL: 47", "prediction": 47, "valid": true, "answer": 47, "correct": true}
+{"id": "validation_0170", "expression": "(62 - 13) * 7", "difficulty": "hard", "response": "FINAL: 409", "prediction": 409, "valid": true, "answer": 343, "correct": false}
+{"id": "validation_0171", "expression": "58 + 67", "difficulty": "easy", "response": "FINAL: 125", "prediction": 125, "valid": true, "answer": 125, "correct": true}
+{"id": "validation_0172", "expression": "34 * 7", "difficulty": "medium", "response": "FINAL: 238", "prediction": 238, "valid": true, "answer": 238, "correct": true}
+{"id": "validation_0173", "expression": "15 + 56", "difficulty": "easy", "response": "FINAL: 71", "prediction": 71, "valid": true, "answer": 71, "correct": true}
+{"id": "validation_0174", "expression": "11 + 4 * 9", "difficulty": "medium", "response": "FINAL: 53", "prediction": 53, "valid": true, "answer": 47, "correct": false}
+{"id": "validation_0175", "expression": "91 * 7", "difficulty": "medium", "response": "FINAL: 637", "prediction": 637, "valid": true, "answer": 637, "correct": true}
+{"id": "validation_0176", "expression": "52 + 2 * 7", "difficulty": "medium", "response": "FINAL: 60", "prediction": 60, "valid": true, "answer": 66, "correct": false}
+{"id": "validation_0177", "expression": "49 + 6 * 8", "difficulty": "medium", "response": "FINAL: 53", "prediction": 53, "valid": true, "answer": 97, "correct": false}
+{"id": "validation_0178", "expression": "17 + 5 * 8", "difficulty": "medium", "response": "FINAL: 43", "prediction": 43, "valid": true, "answer": 57, "correct": false}
+{"id": "validation_0179", "expression": "(25 - 19) * 6", "difficulty": "hard", "response": "FINAL: 30", "prediction": 30, "valid": true, "answer": 36, "correct": false}
+{"id": "validation_0180", "expression": "73 - 28", "difficulty": "easy", "response": "FINAL: 45", "prediction": 45, "valid": true, "answer": 45, "correct": true}
+{"id": "validation_0181", "expression": "65 - 41", "difficulty": "easy", "response": "FINAL: 24", "prediction": 24, "valid": true, "answer": 24, "correct": true}
+{"id": "validation_0182", "expression": "61 - 18", "difficulty": "easy", "response": "FINAL: 43", "prediction": 43, "valid": true, "answer": 43, "correct": true}
+{"id": "validation_0183", "expression": "57 + 4 * 8", "difficulty": "medium", "response": "FINAL: 61", "prediction": 61, "valid": true, "answer": 89, "correct": false}
+{"id": "validation_0184", "expression": "43 + 78", "difficulty": "easy", "response": "FINAL: 121", "prediction": 121, "valid": true, "answer": 121, "correct": true}
+{"id": "validation_0185", "expression": "48 - 16", "difficulty": "easy", "response": "FINAL: 32", "prediction": 32, "valid": true, "answer": 32, "correct": true}
+{"id": "validation_0186", "expression": "(79 - 42) * 6", "difficulty": "hard", "response": "FINAL: 108", "prediction": 108, "valid": true, "answer": 222, "correct": false}
+{"id": "validation_0187", "expression": "32 + 7 * 8", "difficulty": "medium", "response": "FINAL: 50", "prediction": 50, "valid": true, "answer": 88, "correct": false}
+{"id": "validation_0188", "expression": "78 * 88 - 27", "difficulty": "hard", "response": "FINAL: 690", "prediction": 690, "valid": true, "answer": 6837, "correct": false}
+{"id": "validation_0189", "expression": "76 - 73", "difficulty": "easy", "response": "FINAL: 3", "prediction": 3, "valid": true, "answer": 3, "correct": true}
+{"id": "validation_0190", "expression": "17 * 5", "difficulty": "medium", "response": "FINAL: 85", "prediction": 85, "valid": true, "answer": 85, "correct": true}
+{"id": "validation_0191", "expression": "56 * 9", "difficulty": "medium", "response": "FINAL: 504", "prediction": 504, "valid": true, "answer": 504, "correct": true}
+{"id": "validation_0192", "expression": "10 + 33", "difficulty": "easy", "response": "FINAL: 43", "prediction": 43, "valid": true, "answer": 43, "correct": true}
+{"id": "validation_0193", "expression": "(62 - 36) * 2", "difficulty": "hard", "response": "FINAL: 108", "prediction": 108, "valid": true, "answer": 52, "correct": false}
+{"id": "validation_0194", "expression": "36 + 2 * 8", "difficulty": "medium", "response": "FINAL: 50", "prediction": 50, "valid": true, "answer": 52, "correct": false}
+{"id": "validation_0195", "expression": "79 * 97 - 43", "difficulty": "hard", "response": "FINAL: 680", "prediction": 680, "valid": true, "answer": 7620, "correct": false}
+{"id": "validation_0196", "expression": "(86 - 86) * 6", "difficulty": "hard", "response": "FINAL: 0", "prediction": 0, "valid": true, "answer": 0, "correct": true}
+{"id": "validation_0197", "expression": "31 + 6 * 9", "difficulty": "medium", "response": "FINAL: 55", "prediction": 55, "valid": true, "answer": 85, "correct": false}
+{"id": "validation_0198", "expression": "(66 - 30) * 7", "difficulty": "hard", "response": "FINAL: 150", "prediction": 150, "valid": true, "answer": 252, "correct": false}
+{"id": "validation_0199", "expression": "37 * 3", "difficulty": "medium", "response": "FINAL: 111", "prediction": 111, "valid": true, "answer": 111, "correct": true}
+{"id": "validation_0200", "expression": "75 - 67", "difficulty": "easy", "response": "FINAL: 8", "prediction": 8, "valid": true, "answer": 8, "correct": true}
+{"id": "validation_0201", "expression": "(51 - 50) * 7", "difficulty": "hard", "response": "FINAL: 1", "prediction": 1, "valid": true, "answer": 7, "correct": false}
+{"id": "validation_0202", "expression": "14 * 4", "difficulty": "medium", "response": "FINAL: 56", "prediction": 56, "valid": true, "answer": 56, "correct": true}
+{"id": "validation_0203", "expression": "79 - 32", "difficulty": "easy", "response": "FINAL: 47", "prediction": 47, "valid": true, "answer": 47, "correct": true}
+{"id": "validation_0204", "expression": "(52 - 25) * 7", "difficulty": "hard", "response": "FINAL: 109", "prediction": 109, "valid": true, "answer": 189, "correct": false}
+{"id": "validation_0205", "expression": "81 * 3", "difficulty": "medium", "response": "FINAL: 243", "prediction": 243, "valid": true, "answer": 243, "correct": true}
+{"id": "validation_0206", "expression": "69 - 50", "difficulty": "easy", "response": "FINAL: 19", "prediction": 19, "valid": true, "answer": 19, "correct": true}
+{"id": "validation_0207", "expression": "(56 - 26) * 5", "difficulty": "hard", "response": "FINAL: 108", "prediction": 108, "valid": true, "answer": 150, "correct": false}
+{"id": "validation_0208", "expression": "42 * 66 - 35", "difficulty": "hard", "response": "FINAL: 270", "prediction": 270, "valid": true, "answer": 2737, "correct": false}
+{"id": "validation_0209", "expression": "18 * 25 - 60", "difficulty": "hard", "response": "FINAL: 390", "prediction": 390, "valid": true, "answer": 390, "correct": true}
+{"id": "validation_0210", "expression": "64 - 44", "difficulty": "easy", "response": "FINAL: 10", "prediction": 10, "valid": true, "answer": 20, "correct": false}
+{"id": "validation_0211", "expression": "48 * 64 - 67", "difficulty": "hard", "response": "FINAL: 305", "prediction": 305, "valid": true, "answer": 3005, "correct": false}
+{"id": "validation_0212", "expression": "47 * 70 - 90", "difficulty": "hard", "response": "FINAL: 3130", "prediction": 3130, "valid": true, "answer": 3200, "correct": false}
+{"id": "validation_0213", "expression": "61 - 31", "difficulty": "easy", "response": "FINAL: 30", "prediction": 30, "valid": true, "answer": 30, "correct": true}
+{"id": "validation_0214", "expression": "59 - 54", "difficulty": "easy", "response": "FINAL: 5\n\nExplanation:\nTo calculate 59 - 54 using the standard order of operations (PEMDAS/BODMAS), we follow these steps:\n\n1. Subtract 54 from 59.\n   59 - 54 = 5\n\nFinal Answer: 5", "prediction": null, "valid": false, "answer": 5, "correct": false}
+{"id": "validation_0215", "expression": "(44 - 17) * 9", "difficulty": "hard", "response": "FINAL: 50", "prediction": 50, "valid": true, "answer": 243, "correct": false}
+{"id": "validation_0216", "expression": "(38 - 23) * 6", "difficulty": "hard", "response": "FINAL: 108", "prediction": 108, "valid": true, "answer": 90, "correct": false}
+{"id": "validation_0217", "expression": "(21 - 11) * 5", "difficulty": "hard", "response": "FINAL: 30", "prediction": 30, "valid": true, "answer": 50, "correct": false}
+{"id": "validation_0218", "expression": "55 + 5 * 6", "difficulty": "medium", "response": "FINAL: 71", "prediction": 71, "valid": true, "answer": 85, "correct": false}
+{"id": "validation_0219", "expression": "82 + 4 * 7", "difficulty": "medium", "response": "FINAL: 90", "prediction": 90, "valid": true, "answer": 110, "correct": false}
+{"id": "validation_0220", "expression": "29 - 15", "difficulty": "easy", "response": "FINAL: 14", "prediction": 14, "valid": true, "answer": 14, "correct": true}
+{"id": "validation_0221", "expression": "28 * 76 - 76", "difficulty": "hard", "response": "FINAL: 1908", "prediction": 1908, "valid": true, "answer": 2052, "correct": false}
+{"id": "validation_0222", "expression": "21 + 5 * 6", "difficulty": "medium", "response": "FINAL: 37", "prediction": 37, "valid": true, "answer": 51, "correct": false}
+{"id": "validation_0223", "expression": "92 - 45", "difficulty": "easy", "response": "FINAL: 47", "prediction": 47, "valid": true, "answer": 47, "correct": true}
+{"id": "validation_0224", "expression": "56 + 5 * 9", "difficulty": "medium", "response": "FINAL: 71", "prediction": 71, "valid": true, "answer": 101, "correct": false}
+{"id": "validation_0225", "expression": "88 - 85", "difficulty": "easy", "response": "FINAL: 3", "prediction": 3, "valid": true, "answer": 3, "correct": true}
+{"id": "validation_0226", "expression": "(79 - 39) * 6", "difficulty": "hard", "response": "FINAL: 108", "prediction": 108, "valid": true, "answer": 240, "correct": false}
+{"id": "validation_0227", "expression": "17 * 74 - 81", "difficulty": "hard", "response": "FINAL: 1259", "prediction": 1259, "valid": true, "answer": 1177, "correct": false}
+{"id": "validation_0228", "expression": "(53 - 13) * 9", "difficulty": "hard", "response": "FINAL: 408", "prediction": 408, "valid": true, "answer": 360, "correct": false}
+{"id": "validation_0229", "expression": "96 - 91", "difficulty": "easy", "response": "FINAL: 5", "prediction": 5, "valid": true, "answer": 5, "correct": true}
+{"id": "validation_0230", "expression": "12 + 58", "difficulty": "easy", "response": "FINAL: 70", "prediction": 70, "valid": true, "answer": 70, "correct": true}
+{"id": "validation_0231", "expression": "(84 - 50) * 4", "difficulty": "hard", "response": "FINAL: 160", "prediction": 160, "valid": true, "answer": 136, "correct": false}
+{"id": "validation_0232", "expression": "14 + 33", "difficulty": "easy", "response": "FINAL: 47", "prediction": 47, "valid": true, "answer": 47, "correct": true}
+{"id": "validation_0233", "expression": "(81 - 45) * 9", "difficulty": "hard", "response": "FINAL: 360", "prediction": 360, "valid": true, "answer": 324, "correct": false}
+{"id": "validation_0234", "expression": "15 * 15 - 63", "difficulty": "hard", "response": "FINAL: 270", "prediction": 270, "valid": true, "answer": 162, "correct": false}
+{"id": "validation_0235", "expression": "26 * 86 - 69", "difficulty": "hard", "response": "FINAL: 2158", "prediction": 2158, "valid": true, "answer": 2167, "correct": false}
+{"id": "validation_0236", "expression": "45 - 40", "difficulty": "easy", "response": "FINAL: 5", "prediction": 5, "valid": true, "answer": 5, "correct": true}
+{"id": "validation_0237", "expression": "15 + 68", "difficulty": "easy", "response": "FINAL: 83", "prediction": 83, "valid": true, "answer": 83, "correct": true}
+{"id": "validation_0238", "expression": "29 * 52 - 43", "difficulty": "hard", "response": "FINAL: 137", "prediction": 137, "valid": true, "answer": 1465, "correct": false}
+{"id": "validation_0239", "expression": "26 * 4", "difficulty": "medium", "response": "FINAL: 108", "prediction": 108, "valid": true, "answer": 104, "correct": false}
+{"id": "validation_0240", "expression": "27 + 65", "difficulty": "easy", "response": "FINAL: 92", "prediction": 92, "valid": true, "answer": 92, "correct": true}
+{"id": "validation_0241", "expression": "(81 - 62) * 2", "difficulty": "hard", "response": "FINAL: 30", "prediction": 30, "valid": true, "answer": 38, "correct": false}
+{"id": "validation_0242", "expression": "47 * 3", "difficulty": "medium", "response": "FINAL: 141", "prediction": 141, "valid": true, "answer": 141, "correct": true}
+{"id": "validation_0243", "expression": "40 + 71", "difficulty": "easy", "response": "FINAL: 111", "prediction": 111, "valid": true, "answer": 111, "correct": true}
+{"id": "validation_0244", "expression": "28 * 46 - 56", "difficulty": "hard", "response": "FINAL: 1308", "prediction": 1308, "valid": true, "answer": 1232, "correct": false}
+{"id": "validation_0245", "expression": "26 + 81", "difficulty": "easy", "response": "FINAL: 107", "prediction": 107, "valid": true, "answer": 107, "correct": true}
+{"id": "validation_0246", "expression": "65 - 49", "difficulty": "easy", "response": "FINAL: 16", "prediction": 16, "valid": true, "answer": 16, "correct": true}
+{"id": "validation_0247", "expression": "10 * 85 - 92", "difficulty": "hard", "response": "FINAL: 73", "prediction": 73, "valid": true, "answer": 758, "correct": false}
+{"id": "validation_0248", "expression": "70 * 87 - 34", "difficulty": "hard", "response": "FINAL: 619", "prediction": 619, "valid": true, "answer": 6056, "correct": false}
+{"id": "validation_0249", "expression": "(72 - 41) * 5", "difficulty": "hard", "response": "FINAL: 90", "prediction": 90, "valid": true, "answer": 155, "correct": false}
+{"id": "validation_0250", "expression": "28 - 16", "difficulty": "easy", "response": "FINAL: 12", "prediction": 12, "valid": true, "answer": 12, "correct": true}
+{"id": "validation_0251", "expression": "60 - 40", "difficulty": "easy", "response": "FINAL: 28", "prediction": 28, "valid": true, "answer": 20, "correct": false}
+{"id": "validation_0252", "expression": "90 - 80", "difficulty": "easy", "response": "FINAL: 10", "prediction": 10, "valid": true, "answer": 10, "correct": true}
+{"id": "validation_0253", "expression": "32 + 4 * 7", "difficulty": "medium", "response": "FINAL: 50", "prediction": 50, "valid": true, "answer": 60, "correct": false}
+{"id": "validation_0254", "expression": "24 - 17", "difficulty": "easy", "response": "FINAL: 7", "prediction": 7, "valid": true, "answer": 7, "correct": true}
+{"id": "validation_0255", "expression": "17 - 10", "difficulty": "easy", "response": "FINAL: 7", "prediction": 7, "valid": true, "answer": 7, "correct": true}
+{"id": "validation_0256", "expression": "36 * 8", "difficulty": "medium", "response": "FINAL: 304", "prediction": 304, "valid": true, "answer": 288, "correct": false}
+{"id": "validation_0257", "expression": "29 + 49", "difficulty": "easy", "response": "FINAL: 78", "prediction": 78, "valid": true, "answer": 78, "correct": true}
+{"id": "validation_0258", "expression": "49 + 96", "difficulty": "easy", "response": "FINAL: 145", "prediction": 145, "valid": true, "answer": 145, "correct": true}
+{"id": "validation_0259", "expression": "(73 - 30) * 7", "difficulty": "hard", "response": "FINAL: 185", "prediction": 185, "valid": true, "answer": 301, "correct": false}
+{"id": "validation_0260", "expression": "56 * 6", "difficulty": "medium", "response": "FINAL: 336", "prediction": 336, "valid": true, "answer": 336, "correct": true}
+{"id": "validation_0261", "expression": "35 + 4 * 9", "difficulty": "medium", "response": "FINAL: 61", "prediction": 61, "valid": true, "answer": 71, "correct": false}
+{"id": "validation_0262", "expression": "37 - 29", "difficulty": "easy", "response": "FINAL: 8", "prediction": 8, "valid": true, "answer": 8, "correct": true}
+{"id": "validation_0263", "expression": "40 * 93 - 15", "difficulty": "hard", "response": "FINAL: 378", "prediction": 378, "valid": true, "answer": 3705, "correct": false}
+{"id": "validation_0264", "expression": "83 + 3 * 9", "difficulty": "medium", "response": "FINAL: 85", "prediction": 85, "valid": true, "answer": 110, "correct": false}
+{"id": "validation_0265", "expression": "(41 - 19) * 5", "difficulty": "hard", "response": "FINAL: 60", "prediction": 60, "valid": true, "answer": 110, "correct": false}
+{"id": "validation_0266", "expression": "27 * 7", "difficulty": "medium", "response": "FINAL: 195", "prediction": 195, "valid": true, "answer": 189, "correct": false}
+{"id": "validation_0267", "expression": "84 - 61", "difficulty": "easy", "response": "FINAL: 23", "prediction": 23, "valid": true, "answer": 23, "correct": true}
+{"id": "validation_0268", "expression": "27 * 71 - 58", "difficulty": "hard", "response": "FINAL: 1939", "prediction": 1939, "valid": true, "answer": 1859, "correct": false}
+{"id": "validation_0269", "expression": "(68 - 15) * 5", "difficulty": "hard", "response": "FINAL: 300", "prediction": 300, "valid": true, "answer": 265, "correct": false}
+{"id": "validation_0270", "expression": "29 + 56", "difficulty": "easy", "response": "FINAL: 85", "prediction": 85, "valid": true, "answer": 85, "correct": true}
+{"id": "validation_0271", "expression": "31 + 86", "difficulty": "easy", "response": "FINAL: 117", "prediction": 117, "valid": true, "answer": 117, "correct": true}
+{"id": "validation_0272", "expression": "(66 - 26) * 8", "difficulty": "hard", "response": "FINAL: 100", "prediction": 100, "valid": true, "answer": 320, "correct": false}
+{"id": "validation_0273", "expression": "25 + 3 * 4", "difficulty": "medium", "response": "FINAL: 29", "prediction": 29, "valid": true, "answer": 37, "correct": false}
+{"id": "validation_0274", "expression": "11 + 88", "difficulty": "easy", "response": "FINAL: 99", "prediction": 99, "valid": true, "answer": 99, "correct": true}
+{"id": "validation_0275", "expression": "53 + 3 * 4", "difficulty": "medium", "response": "FINAL: 57", "prediction": 57, "valid": true, "answer": 65, "correct": false}
+{"id": "validation_0276", "expression": "10 * 4", "difficulty": "medium", "response": "FINAL: 42", "prediction": 42, "valid": true, "answer": 40, "correct": false}
+{"id": "validation_0277", "expression": "(67 - 57) * 8", "difficulty": "hard", "response": "FINAL: 109", "prediction": 109, "valid": true, "answer": 80, "correct": false}
+{"id": "validation_0278", "expression": "61 + 3 * 4", "difficulty": "medium", "response": "FINAL: 67", "prediction": 67, "valid": true, "answer": 73, "correct": false}
+{"id": "validation_0279", "expression": "59 * 72 - 55", "difficulty": "hard", "response": "FINAL: 3810", "prediction": 3810, "valid": true, "answer": 4193, "correct": false}
+{"id": "validation_0280", "expression": "57 + 3 * 3", "difficulty": "medium", "response": "FINAL: 60", "prediction": 60, "valid": true, "answer": 66, "correct": false}
+{"id": "validation_0281", "expression": "44 - 31", "difficulty": "easy", "response": "FINAL: 13", "prediction": 13, "valid": true, "answer": 13, "correct": true}
+{"id": "validation_0282", "expression": "90 - 19", "difficulty": "easy", "response": "FINAL: 71", "prediction": 71, "valid": true, "answer": 71, "correct": true}
+{"id": "validation_0283", "expression": "52 + 86", "difficulty": "easy", "response": "FINAL: 138", "prediction": 138, "valid": true, "answer": 138, "correct": true}
+{"id": "validation_0284", "expression": "44 + 3 * 8", "difficulty": "medium", "response": "FINAL: 52", "prediction": 52, "valid": true, "answer": 68, "correct": false}
+{"id": "validation_0285", "expression": "21 + 93", "difficulty": "easy", "response": "FINAL: 114", "prediction": 114, "valid": true, "answer": 114, "correct": true}
+{"id": "validation_0286", "expression": "65 * 85 - 10", "difficulty": "hard", "response": "FINAL: 530", "prediction": 530, "valid": true, "answer": 5515, "correct": false}
+{"id": "validation_0287", "expression": "42 * 4", "difficulty": "medium", "response": "FINAL: 176", "prediction": 176, "valid": true, "answer": 168, "correct": false}
+{"id": "validation_0288", "expression": "83 * 2", "difficulty": "medium", "response": "FINAL: 166", "prediction": 166, "valid": true, "answer": 166, "correct": true}
+{"id": "validation_0289", "expression": "16 * 6", "difficulty": "medium", "response": "FINAL: 96", "prediction": 96, "valid": true, "answer": 96, "correct": true}
+{"id": "validation_0290", "expression": "87 + 4 * 5", "difficulty": "medium", "response": "FINAL: 63", "prediction": 63, "valid": true, "answer": 107, "correct": false}
+{"id": "validation_0291", "expression": "36 * 4", "difficulty": "medium", "response": "FINAL: 144", "prediction": 144, "valid": true, "answer": 144, "correct": true}
+{"id": "validation_0292", "expression": "73 - 61", "difficulty": "easy", "response": "FINAL: 12", "prediction": 12, "valid": true, "answer": 12, "correct": true}
+{"id": "validation_0293", "expression": "53 * 2", "difficulty": "medium", "response": "FINAL: 106", "prediction": 106, "valid": true, "answer": 106, "correct": true}
+{"id": "validation_0294", "expression": "11 + 35", "difficulty": "easy", "response": "FINAL: 46", "prediction": 46, "valid": true, "answer": 46, "correct": true}
+{"id": "validation_0295", "expression": "94 * 2", "difficulty": "medium", "response": "FINAL: 188", "prediction": 188, "valid": true, "answer": 188, "correct": true}
+{"id": "validation_0296", "expression": "58 - 13", "difficulty": "easy", "response": "FINAL: 45", "prediction": 45, "valid": true, "answer": 45, "correct": true}
+{"id": "validation_0297", "expression": "83 - 65", "difficulty": "easy", "response": "FINAL: 18", "prediction": 18, "valid": true, "answer": 18, "correct": true}
+{"id": "validation_0298", "expression": "72 * 6", "difficulty": "medium", "response": "FINAL: 432", "prediction": 432, "valid": true, "answer": 432, "correct": true}
+{"id": "validation_0299", "expression": "69 + 75", "difficulty": "easy", "response": "FINAL: 144", "prediction": 144, "valid": true, "answer": 144, "correct": true}

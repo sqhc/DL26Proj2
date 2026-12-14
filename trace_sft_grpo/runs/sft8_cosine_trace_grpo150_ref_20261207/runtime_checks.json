@@ -1,0 +1,11 @@
+{
+  "policy_active_adapter": "default",
+  "policy_trainable_parameters": 540672,
+  "policy_base_frozen": true,
+  "reference_trainable_parameters": 0,
+  "reference_initial_logits_max_abs_diff": 0.0,
+  "reference_unchanged_after_training": true,
+  "reference_hash_before": "3c2256ca320cb5540208fb7e22c6b2fec9cb1ee2a4457bfe2ad3c59df9aee8bd",
+  "reference_hash_after": "3c2256ca320cb5540208fb7e22c6b2fec9cb1ee2a4457bfe2ad3c59df9aee8bd",
+  "global_step": 150
+}

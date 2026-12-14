@@ -1,0 +1,7 @@
+  0%|          | 0.00/8.59k [00:00<?, ?B/s]100%|██████████| 8.59k/8.59k [00:00<00:00, 29.9kB/s]
+Submission ref: 59817666
+2 submissions remaining today.
+Successfully submitted to NYU Tandon Deep Learning F26 - Project 2     ref  fileName                     date                        description                                                                                                                                         status                     publicScore  privateScore  
+--------  ---------------------------  --------------------------  --------------------------------------------------------------------------------------------------------------------------------------------------  -------------------------  -----------  ------------  
+59817666  submission.csv               2026-12-13 16:05:53.113000  Final: trace SFT (cosine, 8 epochs) -> official-config GRPO 150 steps, frozen SFT reference                                                         SubmissionStatus.PENDING                              
+59785760  submission.csv               2026-12-13 03:21:29.983000  Canonical AST SFT Warm-Start -> Conservative Dr. GRPO                                                                                               SubmissionStatus.COMPLETE  0.98888                    

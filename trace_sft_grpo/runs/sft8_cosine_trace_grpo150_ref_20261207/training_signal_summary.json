@@ -1,0 +1,84 @@
+{
+  "records": 31,
+  "steps_logged": [
+    5,
+    10,
+    15,
+    20,
+    25,
+    30,
+    35,
+    40,
+    45,
+    50,
+    55,
+    60,
+    65,
+    70,
+    75,
+    80,
+    85,
+    90,
+    95,
+    100,
+    105,
+    110,
+    115,
+    120,
+    125,
+    130,
+    135,
+    140,
+    145,
+    150,
+    150
+  ],
+  "loss": {
+    "count": 30,
+    "unique": [
+      0.0
+    ]
+  },
+  "grad_norm": {
+    "count": 30,
+    "unique": [
+      0.0
+    ]
+  },
+  "rewards/arithmetic_reward/mean": {
+    "count": 30,
+    "unique": [
+      1.0
+    ]
+  },
+  "rewards/arithmetic_reward/std": {
+    "count": 30,
+    "unique": [
+      0.0
+    ]
+  },
+  "reward": {
+    "count": 30,
+    "unique": [
+      1.0
+    ]
+  },
+  "reward_std": {
+    "count": 30,
+    "unique": [
+      0.0
+    ]
+  },
+  "frac_reward_zero_std": {
+    "count": 30,
+    "unique": [
+      1.0
+    ]
+  },
+  "kl": {
+    "count": 30,
+    "unique": [
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+CUDA_VISIBLE_DEVICES=1 proj2/.venv/bin/python proj2/infer.py --split validation --adapter proj2/runs/sft8_cosine_trace_grpo150_ref_20261207/adapter --out proj2/runs/sft8_cosine_trace_grpo150_ref_20261207_validation --device cuda:0 --batch-size 8 --max-new-tokens 128

@@ -1,0 +1,31 @@
+{
+  "method": "trace_completion_sft",
+  "trace": true,
+  "model": "Qwen/Qwen2.5-0.5B-Instruct",
+  "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+  "data": "data/train.csv",
+  "rows": 1800,
+  "epochs": 8,
+  "batch_size": 8,
+  "gradient_accumulation_steps": 1,
+  "learning_rate": 0.0002,
+  "rank": 8,
+  "alpha": 16,
+  "target_modules": [
+    "q_proj",
+    "v_proj"
+  ],
+  "trainable_parameters": 540672,
+  "completion_template": "intermediate equations + FINAL: <computed answer> + EOS",
+  "seed": 42,
+  "max_length": 160,
+  "save_steps": 450,
+  "lr_scheduler_type": "cosine",
+  "warmup_ratio": 0.05,
+  "fp16": false,
+  "bf16": true,
+  "trainer_args": {
+    "lr_scheduler_type": "cosine",
+    "warmup_ratio": 0.05
+  }
+}

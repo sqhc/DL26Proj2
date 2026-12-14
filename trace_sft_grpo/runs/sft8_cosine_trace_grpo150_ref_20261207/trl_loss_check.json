@@ -1,0 +1,9 @@
+{
+  "trl_version": "0.18.1",
+  "loss_type": "grpo",
+  "beta": 0.02,
+  "reference_branch": "self.ref_model is not None -> _get_per_token_logps(self.ref_model, ...); else PeftModel.disable_adapter()",
+  "source_sha256": "df6459eaff812046a0860a880fe209628a8231eef557bbf3cdad9a392703a368",
+  "source_excerpt": "                if self.ref_model is not None:\n                        self.ref_model, input_ids, attention_mask, logits_to_keep\n                    with self.accelerator.unwrap_model(self.model).disable_adapter():",
+  "runtime_config": "runs/sft8_cosine_trace_grpo150_ref_20261207/config.json"
+}

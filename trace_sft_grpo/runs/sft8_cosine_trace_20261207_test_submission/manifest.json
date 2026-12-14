@@ -1,0 +1,20 @@
+{
+  "submission": "runs/sft8_cosine_trace_20261207_test_submission/submission.csv",
+  "rows": 600,
+  "id_order_exact": true,
+  "fields": [
+    "id",
+    "answer"
+  ],
+  "parser": "starter/reward.py",
+  "invalid_sentinel": -999999,
+  "submission_sha256": "2df63737bb24fd03911b12c9f5287c92ede88b3ce8a39dfc7f988c1f789cbcee",
+  "adapter_sha256": "3b06f4965e343922a0346c67d70f3e21a7c0ed5b97e8d6b040ebd36aee43ce4c",
+  "adapter": "runs/sft8_cosine_trace_20261207/adapter/adapter_model.safetensors",
+  "command": "CUDA_VISIBLE_DEVICES=1 proj2/.venv/bin/python proj2/infer.py --split test --adapter proj2/runs/sft8_cosine_trace_20261207/adapter --max-new-tokens 128 --out proj2/runs/sft8_cosine_trace_20261207_test_submission --device cuda:0 --batch-size 8",
+  "code_sha256": {
+    "common.py": "68982d7e5c95eaf2b86bd33196fa1174a8341e00f155ee0a0be0ceb2322251f0",
+    "infer.py": "6bb0c89ccb63e759eb4c09595b20b3811e79e489531efca5e96e465cb5f0243c",
+    "starter/reward.py": "2230f95ef6b24b0a17a1f07a4ece3fb43585f52d354d0ee8ac76fca83982e9db"
+  }
+}
